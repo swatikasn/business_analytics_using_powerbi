@@ -1,0 +1,220 @@
+export const projectMeta = {
+  title: "E-Commerce Sales Analytics",
+  subtitle: "Superstore Dataset · 2014–2017 · 9,994 Orders · Power BI + Next.js",
+  dataset: "Sample Superstore Dataset (Kaggle / Tableau Public)",
+  tools: ["Power BI", "Python", "Pandas", "Next.js", "Recharts"],
+  githubUrl: "https://github.com/YOUR_USERNAME/ecommerce-dashboard",
+}
+
+export const kpiData = {
+  totalRevenue: 2297200,
+  totalProfit: 286397,
+  profitMargin: 12.47,
+  totalOrders: 5009,
+  totalCustomers: 793,
+  avgOrderValue: 458.61,
+  totalProducts: 1862,
+  revenueGrowth3yr: 51.4,
+}
+
+export const monthlyTrend = [
+  { month: "Jan 2014", sales: 14237, profit: 1842 },
+  { month: "Feb 2014", sales: 10116, profit: 1340 },
+  { month: "Mar 2014", sales: 31644, profit: 4020 },
+  { month: "Apr 2014", sales: 16614, profit: 2104 },
+  { month: "May 2014", sales: 33785, profit: 4226 },
+  { month: "Jun 2014", sales: 27882, profit: 3499 },
+  { month: "Jul 2014", sales: 20735, profit: 2615 },
+  { month: "Aug 2014", sales: 35478, profit: 4437 },
+  { month: "Sep 2014", sales: 53060, profit: 6633 },
+  { month: "Oct 2014", sales: 33491, profit: 4244 },
+  { month: "Nov 2014", sales: 55491, profit: 6905 },
+  { month: "Dec 2014", sales: 58309, profit: 7306 },
+  { month: "Jan 2015", sales: 18541, profit: 2409 },
+  { month: "Feb 2015", sales: 16226, profit: 2096 },
+  { month: "Mar 2015", sales: 44964, profit: 5841 },
+  { month: "Apr 2015", sales: 25049, profit: 3138 },
+  { month: "May 2015", sales: 48331, profit: 6075 },
+  { month: "Jun 2015", sales: 32140, profit: 4026 },
+  { month: "Jul 2015", sales: 29023, profit: 3675 },
+  { month: "Aug 2015", sales: 43076, profit: 5397 },
+  { month: "Sep 2015", sales: 71513, profit: 8973 },
+  { month: "Oct 2015", sales: 37561, profit: 4755 },
+  { month: "Nov 2015", sales: 78628, profit: 9868 },
+  { month: "Dec 2015", sales: 80797, profit: 10107 },
+  { month: "Jan 2016", sales: 24166, profit: 3023 },
+  { month: "Feb 2016", sales: 22410, profit: 2829 },
+  { month: "Mar 2016", sales: 55690, profit: 6973 },
+  { month: "Apr 2016", sales: 28866, profit: 3616 },
+  { month: "May 2016", sales: 60412, profit: 7570 },
+  { month: "Jun 2016", sales: 42617, profit: 5339 },
+  { month: "Jul 2016", sales: 34521, profit: 4332 },
+  { month: "Aug 2016", sales: 57408, profit: 7200 },
+  { month: "Sep 2016", sales: 86904, profit: 10878 },
+  { month: "Oct 2016", sales: 48028, profit: 6030 },
+  { month: "Nov 2016", sales: 97050, profit: 12151 },
+  { month: "Dec 2016", sales: 98095, profit: 12277 },
+  { month: "Jan 2017", sales: 43365, profit: 5420 },
+  { month: "Feb 2017", sales: 37337, profit: 4683 },
+  { month: "Mar 2017", sales: 80796, profit: 10112 },
+  { month: "Apr 2017", sales: 46688, profit: 5851 },
+  { month: "May 2017", sales: 87218, profit: 10914 },
+  { month: "Jun 2017", sales: 59156, profit: 7415 },
+  { month: "Jul 2017", sales: 53671, profit: 6713 },
+  { month: "Aug 2017", sales: 73551, profit: 9213 },
+  { month: "Sep 2017", sales: 114799, profit: 14362 },
+  { month: "Oct 2017", sales: 70139, profit: 8777 },
+  { month: "Nov 2017", sales: 118448, profit: 14836 },
+  { month: "Dec 2017", sales: 134247, profit: 16812 },
+]
+
+export const categoryData = [
+  {
+    category: "Technology",
+    sales: 836154,
+    profit: 145455,
+    margin: 17.4,
+    orders: 1847,
+    share: 36.4,
+    color: "#6366F1",
+  },
+  {
+    category: "Furniture",
+    sales: 741999,
+    profit: 18451,
+    margin: 2.5,
+    orders: 2121,
+    share: 32.3,
+    color: "#F59E0B",
+  },
+  {
+    category: "Office Supplies",
+    sales: 719047,
+    profit: 122491,
+    margin: 17.0,
+    orders: 6026,
+    share: 31.3,
+    color: "#10B981",
+  },
+]
+
+export const subCategoryData = [
+  { name: "Phones", category: "Technology", sales: 330007, profit: 44516, margin: 13.5 },
+  { name: "Chairs", category: "Furniture", sales: 328449, profit: 26590, margin: 8.1 },
+  { name: "Storage", category: "Office Supplies", sales: 223844, profit: 21279, margin: 9.5 },
+  { name: "Tables", category: "Furniture", sales: 206965, profit: -17725, margin: -8.6 },
+  { name: "Binders", category: "Office Supplies", sales: 203413, profit: 30222, margin: 14.9 },
+  { name: "Machines", category: "Technology", sales: 189239, profit: 3385, margin: 1.8 },
+  { name: "Accessories", category: "Technology", sales: 167380, profit: 41937, margin: 25.1 },
+  { name: "Copiers", category: "Technology", sales: 149528, profit: 55618, margin: 37.2 },
+  { name: "Bookcases", category: "Furniture", sales: 114880, profit: -3473, margin: -3.0 },
+  { name: "Appliances", category: "Office Supplies", sales: 107532, profit: 18138, margin: 16.9 },
+  { name: "Furnishings", category: "Furniture", sales: 91705, profit: 13059, margin: 14.2 },
+  { name: "Paper", category: "Office Supplies", sales: 78479, profit: 34054, margin: 43.4 },
+  { name: "Supplies", category: "Office Supplies", sales: 46674, profit: -1189, margin: -2.5 },
+  { name: "Art", category: "Office Supplies", sales: 27119, profit: 6528, margin: 24.1 },
+  { name: "Labels", category: "Office Supplies", sales: 12486, profit: 5546, margin: 44.4 },
+  { name: "Fasteners", category: "Office Supplies", sales: 3024, profit: 950, margin: 31.4 },
+  { name: "Envelopes", category: "Office Supplies", sales: 16476, profit: 6964, margin: 42.3 },
+]
+
+export const regionalData = [
+  { region: "West", sales: 725458, profit: 108418, margin: 14.9, orders: 1617, customers: 531 },
+  { region: "East", sales: 678781, profit: 91523, margin: 13.5, orders: 1407, customers: 405 },
+  { region: "Central", sales: 501240, profit: 39706, margin: 7.9, orders: 2323, customers: 378 },
+  { region: "South", sales: 391722, profit: 46749, margin: 11.9, orders: 1005, customers: 300 },
+]
+
+export const topStates = [
+  { state: "California", sales: 457688, profit: 76381, margin: 16.7 },
+  { state: "New York", sales: 310876, profit: 74038, margin: 23.8 },
+  { state: "Texas", sales: 170188, profit: -25729, margin: -15.1 },
+  { state: "Washington", sales: 138641, profit: 33403, margin: 24.1 },
+  { state: "Pennsylvania", sales: 116512, profit: -15560, margin: -13.4 },
+  { state: "Florida", sales: 89474, profit: -3400, margin: -3.8 },
+  { state: "Illinois", sales: 80166, profit: 12972, margin: 16.2 },
+  { state: "Michigan", sales: 76270, profit: 24463, margin: 32.1 },
+  { state: "Ohio", sales: 78258, profit: -16979, margin: -21.7 },
+  { state: "Virginia", sales: 70636, profit: 18597, margin: 26.3 },
+]
+
+export const segmentData = [
+  { segment: "Consumer", sales: 1161401, profit: 134119, margin: 11.5, orders: 2594, customers: 411, avgOrderValue: 447.7 },
+  { segment: "Corporate", sales: 706146, profit: 91979, margin: 13.0, orders: 1530, customers: 236, avgOrderValue: 461.5 },
+  { segment: "Home Office", sales: 429653, profit: 60299, margin: 14.0, orders: 885, customers: 146, avgOrderValue: 485.5 },
+]
+
+export const shippingData = [
+  { mode: "Standard Class", orders: 5968, share: 59.7, avgDays: 5.0, color: "#3B82F6" },
+  { mode: "Second Class", orders: 1945, share: 19.5, avgDays: 3.0, color: "#8B5CF6" },
+  { mode: "First Class", orders: 1538, share: 15.4, avgDays: 2.2, color: "#10B981" },
+  { mode: "Same Day", orders: 543, share: 5.4, avgDays: 0.0, color: "#F59E0B" },
+]
+
+export const topProducts = [
+  { name: "Canon imageCLASS 2200 Advanced Copier", category: "Technology", sales: 61600, profit: 25199, margin: 40.9 },
+  { name: "Fellowes PB500 Electric Punch Plastic Comb Binding Machine", category: "Technology", sales: 27453, profit: 7753, margin: 28.2 },
+  { name: "Cisco TelePresence System EX90", category: "Technology", sales: 22638, profit: -1812, margin: -8.0 },
+  { name: "HON 5400 Series Task Chairs", category: "Furniture", sales: 21870, profit: 5991, margin: 27.4 },
+  { name: "GBC DocuBind TL300 Electric Binding System", category: "Technology", sales: 19823, profit: 1188, margin: 6.0 },
+  { name: "Cubify CubeX 3D Printer Double Head Print", category: "Technology", sales: 17499, profit: -3840, margin: -21.9 },
+  { name: "Ibico EPK-21 Electric Binding System", category: "Technology", sales: 16099, profit: 4912, margin: 30.5 },
+  { name: "Bretford CR4500 Series Slim Rectangular Table", category: "Furniture", sales: 15564, profit: -3815, margin: -24.5 },
+  { name: "Ativa V4110MDD Micro-Cut Shredder", category: "Technology", sales: 14999, profit: 4275, margin: 28.5 },
+  { name: "GBC Ibimaster 500 Manual ProClick Binding System", category: "Technology", sales: 14899, profit: 4783, margin: 32.1 },
+]
+
+export const yoyData = [
+  { year: "2014", sales: 484247, profit: 49544, growth: null },
+  { year: "2015", sales: 470532, profit: 61617, growth: -2.8 },
+  { year: "2016", sales: 609206, profit: 81796, growth: 29.5 },
+  { year: "2017", sales: 733215, profit: 93440, growth: 20.4 },
+]
+
+export const keyInsights = [
+  {
+    id: 1,
+    type: "warning",
+    title: "Tables Sub-Category Is Loss-Making",
+    stat: "-$17,725",
+    statLabel: "net loss on $206K revenue",
+    description: "Tables generate an -8.6% margin. Despite high revenue volume, this sub-category destroys value and needs immediate pricing review or discontinuation.",
+    recommendation: "Increase table prices by 12-15% or bundle with high-margin accessories.",
+  },
+  {
+    id: 2,
+    type: "success",
+    title: "Q4 Consistently Spikes 40-60%",
+    stat: "~33%",
+    statLabel: "of annual revenue in Q4",
+    description: "November and December are the strongest months every single year from 2014–2017. This is a predictable, reliable demand pattern.",
+    recommendation: "Increase inventory and staffing levels from October onwards every year.",
+  },
+  {
+    id: 3,
+    type: "info",
+    title: "Technology Has Highest Margin",
+    stat: "17.4%",
+    statLabel: "Technology profit margin",
+    description: "Technology is the most profitable category at 17.4% margin, nearly 7× Furniture's 2.5% margin despite similar revenue.",
+    recommendation: "Prioritise Technology product expansion and upselling campaigns.",
+  },
+  {
+    id: 4,
+    type: "warning",
+    title: "Texas & Ohio Are Loss-Making States",
+    stat: "-$42.7K",
+    statLabel: "combined losses in TX + OH",
+    description: "Texas alone loses -$25,729 on $170K revenue (-15.1% margin). Ohio loses -$16,979. High discounting is the likely cause.",
+    recommendation: "Review discount policies in these states. Reduce max discount to 20%.",
+  },
+  {
+    id: 5,
+    type: "success",
+    title: "3-Year Revenue Growth of 51.4%",
+    stat: "+51.4%",
+    statLabel: "revenue growth 2014 to 2017",
+    description: "Revenue grew from $484K in 2014 to $733K in 2017. The strongest growth was 2015→2016 at +29.5%.",
+    recommendation: "Growth is strong — focus on improving margin quality alongside top-line growth.",
+  },
+]

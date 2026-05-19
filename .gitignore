@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.env
+analysis/output/
+data/*.csv
+
+# Next.js
+dashboard/node_modules/
+dashboard/.next/
+dashboard/.env.local
+
+# Power BI (binary — too large for git)
+**/*.pbix
+
+# OS
+.DS_Store
+Thumbs.db
